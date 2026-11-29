@@ -202,6 +202,11 @@ input[type="checkbox"]:focus-visible {
     overflow-wrap: anywhere;
 }
 
+.task-item input[type="checkbox"],
+.btn-delete-task {
+    flex-shrink: 0;
+}
+
 .add-task-input,
 .btn-add-task {
     height: var(--control-height);
