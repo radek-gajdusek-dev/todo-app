@@ -2,19 +2,19 @@
 
 ## About this project
 
-A simple **responsive** to-do application built with HTML and CSS, with JavaScript functionality planned.
+A simple **responsive** to-do application built with HTML, CSS and vanilla JavaScript.
 
 ### Technologies
 
 - HTML
 - CSS
-- JavaScript (coming soon)
+- JavaScript
 
 ### Features
 
 - [x] Responsive layout
 - [x] Task list design
-- [ ] Add tasks
+- [x] Add tasks
 - [ ] Remove tasks
 - [ ] Mark task as completed
 - [ ] Save tasks using localStorage
