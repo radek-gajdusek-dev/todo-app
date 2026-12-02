@@ -62,6 +62,12 @@ function addTask(taskText) {
     updateTaskCount();
 }
 
+function deleteTask(taskItem) {
+    taskItem.remove();
+
+    updateTaskCount();
+}
+
 updateTaskCount();
 
 formAddTask.addEventListener('submit', (event) => {
@@ -80,4 +86,24 @@ formAddTask.addEventListener('submit', (event) => {
 
     inputAddTask.value = '';
     inputAddTask.focus();
+});
+
+taskList.addEventListener('click', (event) => {
+    if (!(event.target instanceof Element)) {
+        return;
+    }
+
+    const deleteButton = event.target.closest('.btn-delete-task');
+
+    if (!deleteButton) {
+        return
+    }
+
+    const taskItem = deleteButton.closest('.task-item');
+
+    if (!taskItem) {
+        return;
+    }
+
+    deleteTask(taskItem);
 });
