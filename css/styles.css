@@ -265,6 +265,11 @@ input[type="checkbox"]:focus-visible {
     letter-spacing: 1px;
 }
 
+.tasks-count.all-completed {
+    color: #81BA64;
+    font-weight: 600;
+}
+
 .task-item label {
     transition: color .2s ease;
 }
