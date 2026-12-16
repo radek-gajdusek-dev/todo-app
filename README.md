@@ -16,7 +16,7 @@ A simple **responsive** to-do application built with HTML, CSS and vanilla JavaS
 - [x] Task list design
 - [x] Add tasks
 - [x] Remove tasks
-- [ ] Mark task as completed
+- [x] Mark task as completed
 - [ ] Save tasks using localStorage
 
 ### Getting started

@@ -41,17 +41,23 @@ function createTaskItem(taskText) {
     return taskItem;
 }
 
-function updateTaskCount() {
-    const count = taskList.children.length;
-    
-    if (count === 0) {
+function updateTaskStats() {
+    const totalTaskCount = taskList.children.length;
+
+    if (totalTaskCount === 0) {
         taskCount.textContent = 'No tasks yet.';
+        taskCount.classList.remove('all-completed');
         return;
     }
-    
-    const taskWord = count === 1 ? 'task' : 'tasks';
 
-    taskCount.textContent = `${count} ${taskWord}`;
+    const completedTaskCount = taskList.querySelectorAll('input[type="checkbox"]:checked').length;
+    const taskWord = totalTaskCount === 1 ? 'task' : 'tasks';
+    const allTasksCompleted = totalTaskCount === completedTaskCount;
+
+    taskCount.textContent = allTasksCompleted ? 'All tasks are completed' 
+    : `${completedTaskCount} of ${totalTaskCount} ${taskWord} completed.`;
+
+    taskCount.classList.toggle('all-completed', allTasksCompleted);
 }
 
 function addTask(taskText) {
@@ -59,16 +65,16 @@ function addTask(taskText) {
 
     taskList.prepend(taskItem);
 
-    updateTaskCount();
+    updateTaskStats();
 }
 
 function deleteTask(taskItem) {
     taskItem.remove();
 
-    updateTaskCount();
+    updateTaskStats();
 }
 
-updateTaskCount();
+updateTaskStats();
 
 formAddTask.addEventListener('submit', (event) => {
     event.preventDefault();
@@ -96,7 +102,7 @@ taskList.addEventListener('click', (event) => {
     const deleteButton = event.target.closest('.btn-delete-task');
 
     if (!deleteButton) {
-        return
+        return;
     }
 
     const taskItem = deleteButton.closest('.task-item');
@@ -106,4 +112,14 @@ taskList.addEventListener('click', (event) => {
     }
 
     deleteTask(taskItem);
+});
+
+taskList.addEventListener('change', (event) => {
+    if (!(event.target instanceof Element)) {
+        return;
+    }
+
+    if (event.target.matches('input[type="checkbox"]')) {
+        updateTaskStats();
+    }
 });
