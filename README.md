@@ -16,9 +16,9 @@ A simple **responsive** to-do application built with HTML, CSS and vanilla JavaS
 - [x] Task list design
 - [x] Add tasks
 - [x] Remove tasks
-- [x] Mark task as completed
-- [ ] Save tasks using localStorage
+- [x] Mark tasks as completed
+- [x] Save and restore tasks using localStorage
 
 ### Getting started
 
-Open `index.html` in your browser.
+Run the project using a local web server, such as Live Server in Visual Studio Code, and open `index.html` in your browser.
