@@ -175,7 +175,9 @@ input[type="checkbox"]:focus-visible {
 .tasks-header {
     display: flex;
     justify-content: space-between;
-    align-items: center;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.3rem 0.75rem;
 
     margin-bottom: 1rem;
 }
