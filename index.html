@@ -11,47 +11,49 @@
         <script src="js/script.js" defer></script>
     </head>
     <body>
-        <header class="main-header">
-            <div class="container">
-                <div class="header-content">
-                    <h1 class="main-title">My Tasks</h1>
+        <div class="app-container">
+            <header class="main-header">
+                <div class="container">
+                    <div class="header-content">
+                        <h1 class="main-title">My Tasks</h1>
 
-                    <p class="greeting-title">Welcome back!</p>
+                        <p class="greeting-title">Welcome back!</p>
 
-                    <p class="post-title">Let's organize your day</p>
-                </div>
-            </div>
-        </header>
-
-        <main>
-            <div class="container">
-                <section class="task-manager">
-                    <form action="#" method="POST">
-                        <div class="form-row-group">
-                            <div class="form-field">
-                                <label for="add-task" class="sr-only">New Task</label>
-                                <input
-                                    type="text"
-                                    name="add-task"
-                                    id="add-task"
-                                    placeholder="Add a new task"
-                                    class="add-task-input"
-                                    maxlength="100"
-                                    required />
-                            </div>
-
-                            <button type="submit" class="btn btn-add-task" aria-label="Add task">+</button>
-                        </div>
-                    </form>
-
-                    <div class="tasks-header">
-                        <h2 class="tasks-title">My tasks</h2>
-                        <p class="tasks-count" aria-live="polite"></p>
+                        <p class="post-title">Let's organize your day</p>
                     </div>
+                </div>
+            </header>
 
-                    <ul class="task-list"></ul>
-                </section>
-            </div>
-        </main>
+            <main>
+                <div class="container">
+                    <section class="task-manager">
+                        <form action="#" method="POST">
+                            <div class="form-row-group">
+                                <div class="form-field">
+                                    <label for="add-task" class="sr-only">New Task</label>
+                                    <input
+                                        type="text"
+                                        name="add-task"
+                                        id="add-task"
+                                        placeholder="Add a new task"
+                                        class="add-task-input"
+                                        maxlength="100"
+                                        required />
+                                </div>
+
+                                <button type="submit" class="btn btn-add-task" aria-label="Add task">+</button>
+                            </div>
+                        </form>
+
+                        <div class="tasks-header">
+                            <h2 class="tasks-title">My tasks</h2>
+                            <p class="tasks-count" aria-live="polite"></p>
+                        </div>
+
+                        <ul class="task-list"></ul>
+                    </section>
+                </div>
+            </main>
+        </div>
     </body>
 </html>
